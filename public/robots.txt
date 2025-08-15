@@ -1,3 +1,35 @@
-# https://www.robotstxt.org/robotstxt.html
+# Robots.txt for 南丁妈妈月子中心
+# Website: https://nanding-mama.com
+
 User-agent: *
-Disallow:
+Allow: /
+Allow: /sitemap.xml
+
+# Block common bot paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /tmp/
+
+# Block unnecessary file types
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /*.txt$
+Disallow: /*.log$
+
+# Allow search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay for polite crawling
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://nanding-mama.com/sitemap.xml
